@@ -1,4 +1,4 @@
-# Salmon — Head of Growth test assignment
+# Salmon — Growth test assignment
 
 A growth plan for the Salmon Credit Line (Philippines): market and audiences, funnel and experiment plan, channel data analysis.
 
@@ -6,12 +6,10 @@ A growth plan for the Salmon Credit Line (Philippines): market and audiences, fu
 
 | What | Where |
 |---|---|
-| Deck, 52 slides (HTML) | [`deck/index.html`](deck/index.html) |
+| Deck, 52 slides (HTML, with the live prototype on slides 27, 28 and 35) | [`deck/index.html`](deck/index.html) |
 | Deck (PDF) | [`files/salmon_deck_en.pdf`](files/salmon_deck_en.pdf) |
-| Calculation spreadsheet | [`files/salmon_calculations_en.xlsx`](files/salmon_calculations_en.xlsx) |
-| Notes and sources | [`files/salmon_notes_en.md`](files/salmon_notes_en.md) |
+| Spreadsheet with formulas: key sheets first (red tabs), general sheets after (grey tabs) | [`files/salmon_calculations_en.xlsx`](files/salmon_calculations_en.xlsx) |
 | Clickable prototype of both experiments | [`prototype/index.html`](prototype/index.html) |
-| Cover letter | [`files/cover_letter.md`](files/cover_letter.md) |
 
 To view the HTML pages, open the repository with GitHub Pages (Settings → Pages → Deploy from branch `main`, folder `/`), or clone it and open `index.html` in a browser.
 
